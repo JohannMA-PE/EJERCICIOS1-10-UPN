@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\johan\\desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio6\\ejercicio6.csproj": {}
+    "C:\\Users\\johan\\Desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio6\\ejercicio6.csproj": {}
   },
   "projects": {
-    "C:\\Users\\johan\\desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio6\\ejercicio6.csproj": {
+    "C:\\Users\\johan\\Desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio6\\ejercicio6.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\johan\\desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio6\\ejercicio6.csproj",
+        "projectUniqueName": "C:\\Users\\johan\\Desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio6\\ejercicio6.csproj",
         "projectName": "ejercicio6",
-        "projectPath": "C:\\Users\\johan\\desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio6\\ejercicio6.csproj",
+        "projectPath": "C:\\Users\\johan\\Desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio6\\ejercicio6.csproj",
         "packagesPath": "C:\\Users\\johan\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\johan\\desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio6\\obj\\",
+        "outputPath": "C:\\Users\\johan\\Desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio6\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
