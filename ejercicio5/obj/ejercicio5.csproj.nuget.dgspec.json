@@ -1,27 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\johan\\Desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio5\\ejercicio5.csproj": {}
+    "C:\\Users\\juanp\\OneDrive\\Desktop\\ejercicio1-10\\EJERCICIOS1-10-UPN\\ejercicio5\\ejercicio5.csproj": {}
   },
   "projects": {
-    "C:\\Users\\johan\\Desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio5\\ejercicio5.csproj": {
+    "C:\\Users\\juanp\\OneDrive\\Desktop\\ejercicio1-10\\EJERCICIOS1-10-UPN\\ejercicio5\\ejercicio5.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\johan\\Desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio5\\ejercicio5.csproj",
+        "projectUniqueName": "C:\\Users\\juanp\\OneDrive\\Desktop\\ejercicio1-10\\EJERCICIOS1-10-UPN\\ejercicio5\\ejercicio5.csproj",
         "projectName": "ejercicio5",
-        "projectPath": "C:\\Users\\johan\\Desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio5\\ejercicio5.csproj",
-        "packagesPath": "C:\\Users\\johan\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\johan\\Desktop\\homeworks & Projects\\2 EXERCISES-HOMEWORK-UPN\\ejercicio5\\obj\\",
+        "projectPath": "C:\\Users\\juanp\\OneDrive\\Desktop\\ejercicio1-10\\EJERCICIOS1-10-UPN\\ejercicio5\\ejercicio5.csproj",
+        "packagesPath": "C:\\Users\\juanp\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\juanp\\OneDrive\\Desktop\\ejercicio1-10\\EJERCICIOS1-10-UPN\\ejercicio5\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\johan\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\juanp\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
